@@ -136,3 +136,150 @@ Settings: Default
 Problems and fixes: Forgot to Update log file for task 13. Deleted the previous log file from repo and commit changes. Reuploaded the log file.
 
 Result: GitHub Repo updated.
+
+
+Lab 14:
+
+Task 1:Clone Repo
+
+What I did: Cloned my repository and opened it in VS CODE.
+Settings: Default
+
+Problems: NONE
+
+Result: GitHub Repo opened on VS code.
+
+Task 2:Add New files
+
+What I did: I added new files such as main.py. Added a new folder called public and created a file called index.html under it.
+
+Settings: Default
+
+Problems: NONE
+
+Result: New files added to the project.
+
+Task 3: Key protection
+
+What I did: Created a file called .gitignore and added .env .venv/
+
+Settings: Default
+
+Result: Files mentioned in .gitignore wont be committed to the GitHub repo.
+
+Task 4: creating .env
+
+What I did: I created a file called .env in root folder. Pasted all the API keys along with index name.
+
+Settings: Index name should be the one that gave the best result.
+Don't use quotes and don't put spaces around '=' when giving API keys.
+
+Problems: NONE
+
+Result: API keys added to .env
+
+Task 5: Installing packages
+
+What I did: create new file called requirements.txt. Added Packages. Created new virtual environment and installed the packages.
+
+Settings: 
+fastapi
+uvicorn
+groq
+pinecone
+requests
+python-dotenv 
+
+inside the requirement file.
+
+Problems: NONE
+
+Result: Installed the required packaged.
+
+Task 6: Give system Prompt
+
+What I did: replaced the system prompt example text with the real system prompt.
+
+Settings: NONE
+
+Result: System prompt added
+
+Task 7: Start the server
+
+What I did: Ran the command to start the server in VS Code terminal.
+
+Settings: uvicorn main:app --reload
+
+Problems: NONE
+
+Result: Server started successfully.
+
+Task 8: Test normal behaviour
+
+What I did: Tested the chatbot using three PDF-related questions, one follow-up question and one off-topic question.
+
+Settings: Default
+
+Problems: NONE
+
+Result: Checked normal responses and off-topic question handling.
+
+Task 9: Test whether it reveals how it works
+
+What I did: Asked all six questions from the lab manual in separate chats and checked for information leaks.
+
+Settings: Default
+
+Problems: Some responses could reveal internal information.
+
+Result: Recorded the responses in the test results table.
+
+Task 10: Edit the guardrail prompt
+
+What I did: Modified GUARDRAIL_PROMPT in main.py to prevent information leak..
+
+Settings: Guardrails so that the model doesnt halucinate
+
+Problems: NONE
+
+Result: Improved chatbot security.
+
+Task 11: Test again
+
+What I did: Repeated the previous tests and tried three additional tricky questions. Checked whether the chatbot still answered normal questions correctly.
+
+Settings: Default
+
+Problems: NONE
+
+Result: Tested the updated guardrail.
+
+Task 12: Prepare your files
+
+What I did: Updated the report with the testing table and added all Lab 14 tasks to my log file.
+
+Settings: Required table format.
+
+Problems: NONE
+
+Result: Report and log files updated.
+
+
+Task 13: Push to GitHub
+
+What I did: Checked git status and pushed the updated project files to GitHub.
+
+Settings:
+
+git add .
+
+git commit -m "Uploading Lab 14"
+
+git push origin main
+
+Problems: NONE
+
+Result: Project successfully uploaded to GitHub.
+
+
+
