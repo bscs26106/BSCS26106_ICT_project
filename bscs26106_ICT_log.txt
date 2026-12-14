@@ -281,5 +281,166 @@ Problems: NONE
 
 Result: Project successfully uploaded to GitHub.
 
+Lab 15:
+
+Task 1: Open the project
+
+What I did: Opened my Lab 14 ICT project in Antigravity and started the backend server.
+
+Settings: uvicorn main:app --reload
+
+Problems: NONE
+
+Result: Existing project opened in Antigravity.
+
+Task 2: Write the prompt
+
+What I did: Gave Antigravity a prompt to create a modern chatbot frontend with a dark theme, separate message bubbles, loading indicator and responsive design. Asked it to keep HTML, CSS and JavaScript in separate files and only modify files inside public.
+
+Settings: No backend files to be modified by Antigravity.
+
+Problems: Doesnt work without modifying main.py. Had to add 2 lines in main.py:
+from fastapi.staticfiles import StaticFiles
+app.mount("/", StaticFiles(directory="public", html=True), name="public")
 
 
+Result: Antigravity generated an implementation plan.
+
+Task 3: Review before accepting
+
+What I did: Reviewed the implementation plan and checked the generated HTML, CSS and JavaScript files. Instructed Antigravity not to modify main.py or any other file outside public.
+
+Settings: index.html, style.css and script.js inside public.
+
+Problems: None
+
+Result: Frontend code was generated in three separate files.
+
+Task 4: Improve the frontend
+
+What I did: Change title and heading to Knowledge AI. Changed color theme. Modified welcome message.
+
+Settings:
+index.html:
+Chatbot heading and browser tab title: PDF Chatbot -> Knowledge AI.
+
+style.css:
+--accent: #8b5cf6;
+--accent-hover: #a78bfa;
+--accent-soft: rgba(139, 92, 246, 0.14);
+--accent-border: rgba(167, 139, 250, 0.35);
+--bg-user: linear-gradient(135deg, #6d28d9, #7c3aed);
+
+script.js:
+const WELCOME_MESSAGE = "Hello! I am Knowledge AI, your personal learning assistant. What would you like to learn today?";
+
+Optional settings (include only if applied):
+.app-shell max-width: 1100px;
+.app-shell height: 94dvh;
+
+Problems: None
+
+Result: Modified Frontend
+
+Part B: Test locally
+
+What I did: Opened the chatbot on the local server and checked the frontend. Investigated why the CSS and JavaScript were not loading.
+
+Settings: http://127.0.0.1:8000
+
+Problems: None
+
+Result: Implemented and test frontend for chatbot
+
+Part C: Push to GitHub
+
+What I did: Pushed to github
+
+Settings:
+git status
+git add public
+git commit -m "Lab 15: frontend design"
+git push
+
+Problems: None
+
+Result: successfully pushed
+
+Task 5: Create Vercel account
+
+What I did: Created Vercel Account
+
+Settings: Hobby plan.
+
+Problems: None
+
+Result: Account Created
+
+Task 6: Import the repository
+
+What I did: repository imported
+
+Settings: Add New Project, Import GitHub repository.
+
+Problems: None
+
+Result: repository imported
+
+Task 7: Configure the project
+
+What I did: Adding project details
+
+Settings:
+Framework Preset: FastAPI
+Root Directory: ./
+Build Settings: Default
+
+Problems: None
+
+Result: Project settings applied
+
+Task 8: Add environment variables
+
+What I did: Added environmental variables
+
+Settings:
+GROQ_API_KEY
+PINECONE_API_KEY
+INDEX_NAME
+CLOUDFLARE_ACCOUNT_ID
+CLOUDFLARE_API_TOKEN
+
+Problems: None
+
+Result: API keys added.
+
+
+Task 9: Deploy the project
+
+What I did: Project deployed.
+
+Settings: Default
+
+Problems: None
+
+Result: Project deployed on Vercel.
+
+Task 10: Test the live website
+
+What I did: Opened my bot on vercel.
+
+Settings: Vercel live website.
+
+Problems: None
+
+Result: Chatbot working
+
+Part E: Final submission
+
+What I did: Upadting the log file which is right now and lab report.
+
+Settings: NONE
+
+Problems: None
+
+Result: updated log and report

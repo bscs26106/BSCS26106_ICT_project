@@ -7,6 +7,7 @@ from fastapi.responses import FileResponse
 from groq import Groq
 from pinecone import Pinecone
 from pydantic import BaseModel
+from fastapi.staticfiles import StaticFiles
 
 # ---------------------------------------------------------------
 # 1. Load the keys from the .env file
@@ -146,3 +147,4 @@ def chat(request: ChatRequest):
 @app.get("/")
 def home():
     return FileResponse("public/index.html")
+app.mount("/", StaticFiles(directory="public", html=True), name="public")
